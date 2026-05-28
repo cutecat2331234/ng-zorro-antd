@@ -215,7 +215,10 @@
 // --------------------------------------------------
 .btn() {
   position: relative;
-  display: inline-block;
+  display: inline-flex;
+  gap: @margin-xs;
+  align-items: center;
+  justify-content: center;
   font-weight: @btn-font-weight;
   white-space: nowrap;
   text-align: center;
@@ -237,6 +240,12 @@
   &:active,
   &:focus {
     outline: 0;
+  }
+
+  &:focus-visible {
+    outline: @line-width-focus solid @primary-3;
+    outline-offset: 1px;
+    transition: outline-offset 0s, outline 0s;
   }
 
   &:not([disabled]):hover {
@@ -467,6 +476,7 @@
 .btn-square(@btnClassName: btn) {
   .square(@btn-square-size);
   .button-size(@btn-square-size; 0; @btn-square-only-icon-size; @btn-border-radius-base);
+  gap: 0;
 
   & > * {
     font-size: @btn-square-only-icon-size;
