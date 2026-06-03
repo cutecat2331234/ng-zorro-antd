@@ -102,7 +102,6 @@ const TREE_SELECT_DEFAULT_CLASS = 'ant-select-dropdown ant-select-tree-dropdown'
     <ng-template
       cdkConnectedOverlay
       nzConnectedOverlay
-      [cdkConnectedOverlayOffsetY]="placement().startsWith('top') ? -4 : 4"
       [cdkConnectedOverlayHasBackdrop]="nzBackdrop"
       [cdkConnectedOverlayOrigin]="cdkOverlayOrigin"
       [cdkConnectedOverlayPositions]="nzPlacement ? positions : []"
@@ -299,12 +298,8 @@ export class NzTreeSelectComponent extends NzTreeBase implements ControlValueAcc
   private readonly platform = inject(Platform);
   private requestId: number = -1;
 
-  protected readonly slideAnimationEnter = slideAnimationEnter(() =>
-    this.placement().startsWith('top') ? 'down' : 'up'
-  );
-  protected readonly slideAnimationLeave = slideAnimationLeave(() =>
-    this.placement().startsWith('top') ? 'down' : 'up'
-  );
+  protected readonly slideAnimationEnter = slideAnimationEnter();
+  protected readonly slideAnimationLeave = slideAnimationLeave();
 
   @Input() nzId: string | null = null;
   @Input({ transform: booleanAttribute }) nzAllowClear: boolean = true;
@@ -741,8 +736,8 @@ export class NzTreeSelectComponent extends NzTreeBase implements ControlValueAcc
   }
 
   onPositionChange(position: ConnectedOverlayPositionChange): void {
-    const placement = getPlacementName(position);
-    this.placement.set(placement as NzPlacementType);
+    const placementName = getPlacementName(position);
+    this.placement.set(placementName as NzPlacementType);
   }
 
   onClearSelection(): void {
@@ -770,13 +765,8 @@ export class NzTreeSelectComponent extends NzTreeBase implements ControlValueAcc
       const triggerWidth = this.triggerWidth;
       cancelAnimationFrame(this.requestId);
       this.requestId = requestAnimationFrame(() => {
-        // Blink triggers style and layout pipelines anytime the `getBoundingClientRect()` is called, which may cause a
-        // frame drop. That's why it's scheduled through the `requestAnimationFrame` to unload the composite thread.
         this.triggerWidth = this.cdkOverlayOrigin.elementRef.nativeElement.getBoundingClientRect().width;
         if (triggerWidth !== this.triggerWidth) {
-          // The `requestAnimationFrame` will trigger change detection, but we're inside an `OnPush` component which won't have
-          // the `ChecksEnabled` state. Calling `markForCheck()` will allow Angular to run the change detection from the root component
-          // down to the `nz-select`. But we'll trigger only local change detection if the `triggerWidth` has been changed.
           this.cdr.detectChanges();
         }
       });

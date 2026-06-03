@@ -101,7 +101,8 @@ let nextId = 0;
             (click)="clickNavItem(tab, $index, $event)"
             (contextmenu)="contextmenuNavItem(tab, $event)"
           >
-            <div
+            <button
+              type="button"
               role="tab"
               [id]="getTabContentId($index)"
               [attr.tabIndex]="getTabIndex(tab, $index)"
@@ -126,7 +127,7 @@ let nextId = 0;
                   (click)="onClose($index, $event)"
                 ></button>
               }
-            </div>
+            </button>
           </div>
         }
       </nz-tabs-nav>

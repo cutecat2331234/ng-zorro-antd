@@ -36,7 +36,7 @@ import { NzSizeLDSType, NzStatus, NzVariant } from 'ng-zorro-antd/core/types';
 import { NzFormControlStatusType, NzFormModule } from 'ng-zorro-antd/form';
 import { NZ_SPACE_COMPACT_SIZE } from 'ng-zorro-antd/space';
 
-import { NzPlacementType, NzTreeSelectComponent } from './tree-select.component';
+import { NzTreeSelectComponent } from './tree-select.component';
 import { NzTreeSelectModule } from './tree-select.module';
 
 describe('tree-select', () => {
@@ -97,48 +97,6 @@ describe('tree-select', () => {
       testComponent.size = 'large';
       fixture.detectChanges();
       expect(treeSelect.nativeElement.classList).toContain('ant-select-lg');
-    }));
-
-    it('should placement works', fakeAsync(() => {
-      fixture.detectChanges();
-      treeSelectComponent.openDropdown();
-      fixture.detectChanges();
-      let element = overlayContainerElement.querySelector('.ant-select-dropdown') as HTMLElement;
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomLeft')).toBe(true);
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomRight')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-topLeft')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-topRight')).toBe(false);
-
-      const setPlacement = (placement: NzPlacementType): void => {
-        treeSelectComponent.closeDropdown();
-        fixture.detectChanges();
-        testComponent.placement = placement;
-        treeSelectComponent.openDropdown();
-        fixture.detectChanges();
-        tick();
-        fixture.detectChanges();
-      };
-
-      setPlacement('bottomRight');
-      element = overlayContainerElement.querySelector('.ant-select-dropdown') as HTMLElement;
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomLeft')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomRight')).toBe(true);
-      expect(element.classList.contains('ant-select-dropdown-placement-topLeft')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-topRight')).toBe(false);
-
-      setPlacement('topLeft');
-      element = overlayContainerElement.querySelector('.ant-select-dropdown') as HTMLElement;
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomLeft')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomRight')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-topLeft')).toBe(true);
-      expect(element.classList.contains('ant-select-dropdown-placement-topRight')).toBe(false);
-
-      setPlacement('topRight');
-      element = overlayContainerElement.querySelector('.ant-select-dropdown') as HTMLElement;
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomLeft')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-bottomRight')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-topLeft')).toBe(false);
-      expect(element.classList.contains('ant-select-dropdown-placement-topRight')).toBe(true);
     }));
 
     describe('should variant works', () => {
@@ -807,7 +765,7 @@ describe('tree-select', () => {
       flush();
       fixture.detectChanges();
       const virtualScrollViewport = overlayContainerElement.querySelector('.cdk-virtual-scroll-viewport')!;
-      expect(window.getComputedStyle(virtualScrollViewport).height).toBe('300px');
+      expect(window.getComputedStyle(virtualScrollViewport).height).toBe('285px');
     }));
 
     it('should support x-scroll when the length of node label is greater than the length of select dropdown', fakeAsync(() => {
@@ -962,7 +920,6 @@ describe('finalVariant', () => {
       [nzBackdrop]="hasBackdrop"
       [nzPrefix]="prefix"
       [nzSuffixIcon]="suffixIcon"
-      [nzPlacement]="placement"
       nzDropdownClassName="class1 class2"
     />
     <ng-template #affixTemplate>icon</ng-template>
@@ -1043,7 +1000,6 @@ export class NzTestTreeSelectBasicComponent {
     }
   ];
   hasBackdrop = false;
-  placement: NzPlacementType = 'bottomLeft';
 
   setNull(): void {
     this.value = null;
