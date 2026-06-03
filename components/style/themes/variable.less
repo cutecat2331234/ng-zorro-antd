@@ -48,12 +48,12 @@
   --@{ant-prefix}-success-color-deprecated-border: colorPalette('@{green-6}', 3);
 
   // ========== Error Color ==========
-  --@{ant-prefix}-error-color: @red-5;
-  --@{ant-prefix}-error-color-hover: color(colorPalette('@{red-5}', 5));
-  --@{ant-prefix}-error-color-active: color(colorPalette('@{red-5}', 7));
-  --@{ant-prefix}-error-color-outline: fade(@red-5, @outline-fade);
-  --@{ant-prefix}-error-color-deprecated-bg: colorPalette('@{red-5}', 1);
-  --@{ant-prefix}-error-color-deprecated-border: colorPalette('@{red-5}', 3);
+  --@{ant-prefix}-error-color: #ff4d4f;
+  --@{ant-prefix}-error-color-hover: color(colorPalette('#ff4d4f', 5));
+  --@{ant-prefix}-error-color-active: color(colorPalette('#ff4d4f', 7));
+  --@{ant-prefix}-error-color-outline: fade(#ff4d4f, @outline-fade);
+  --@{ant-prefix}-error-color-deprecated-bg: colorPalette('#ff4d4f', 1);
+  --@{ant-prefix}-error-color-deprecated-border: colorPalette('#ff4d4f', 3);
 
   // ========= Warning Color =========
   --@{ant-prefix}-warning-color: @gold-6;
@@ -526,7 +526,7 @@
 @input-hover-border-color: @primary-5;
 @input-disabled-bg: @disabled-bg;
 @input-outline-offset: 0 0;
-@input-icon-hover-color: fade(@black, 85%);
+@input-icon-hover-color: rgba(0, 0, 0, 0.88);
 @input-disabled-color: @disabled-color;
 @input-variant-filled-bg: @background-color-base;
 @input-variant-filled-hover-bg: @background-color-dark;

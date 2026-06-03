@@ -2,189 +2,212 @@
 
 @theme: dark;
 // color palettes
-@blue-1: mix(color(colorPalette('@{blue-base}', 8)), @component-background, 15%);
-@blue-2: mix(color(colorPalette('@{blue-base}', 7)), @component-background, 25%);
-@blue-3: mix(@blue-base, @component-background, 30%);
-@blue-4: mix(@blue-base, @component-background, 45%);
-@blue-5: mix(@blue-base, @component-background, 65%);
-@blue-6: mix(@blue-base, @component-background, 85%);
-@blue-7: mix(color(colorPalette('@{blue-base}', 5)), @component-background, 90%);
-@blue-8: mix(color(colorPalette('@{blue-base}', 4)), @component-background, 95%);
-@blue-9: mix(color(colorPalette('@{blue-base}', 3)), @component-background, 97%);
-@blue-10: mix(color(colorPalette('@{blue-base}', 2)), @component-background, 98%);
+// blue
+@blue-1: #111a2c;
+@blue-2: #112545;
+@blue-3: #15325b;
+@blue-4: #15417e;
+@blue-5: #1554ad;
+@blue-6: #1668dc;
+@blue-7: #3c89e8;
+@blue-8: #65a9f3;
+@blue-9: #8dc5f8;
+@blue-10: #b7dcfa;
 
-@purple-1: mix(color(colorPalette('@{purple-base}', 8)), @component-background, 15%);
-@purple-2: mix(color(colorPalette('@{purple-base}', 7)), @component-background, 25%);
-@purple-3: mix(@purple-base, @component-background, 30%);
-@purple-4: mix(@purple-base, @component-background, 45%);
-@purple-5: mix(@purple-base, @component-background, 65%);
-@purple-6: mix(@purple-base, @component-background, 85%);
-@purple-7: mix(color(colorPalette('@{purple-base}', 5)), @component-background, 90%);
-@purple-8: mix(color(colorPalette('@{purple-base}', 4)), @component-background, 95%);
-@purple-9: mix(color(colorPalette('@{purple-base}', 3)), @component-background, 97%);
-@purple-10: mix(color(colorPalette('@{purple-base}', 2)), @component-background, 98%);
+// purple
+@purple-1: #1a1325;
+@purple-2: #24163a;
+@purple-3: #301c4d;
+@purple-4: #3e2069;
+@purple-5: #51258f;
+@purple-6: #642ab5;
+@purple-7: #854eca;
+@purple-8: #ab7ae0;
+@purple-9: #cda8f0;
+@purple-10: #ebd7fa;
 
-@cyan-1: mix(color(colorPalette('@{cyan-base}', 8)), @component-background, 15%);
-@cyan-2: mix(color(colorPalette('@{cyan-base}', 7)), @component-background, 25%);
-@cyan-3: mix(@cyan-base, @component-background, 30%);
-@cyan-4: mix(@cyan-base, @component-background, 45%);
-@cyan-5: mix(@cyan-base, @component-background, 65%);
-@cyan-6: mix(@cyan-base, @component-background, 85%);
-@cyan-7: mix(color(colorPalette('@{cyan-base}', 5)), @component-background, 90%);
-@cyan-8: mix(color(colorPalette('@{cyan-base}', 4)), @component-background, 95%);
-@cyan-9: mix(color(colorPalette('@{cyan-base}', 3)), @component-background, 97%);
-@cyan-10: mix(color(colorPalette('@{cyan-base}', 2)), @component-background, 98%);
+// cyan
+@cyan-1: #112123;
+@cyan-2: #113536;
+@cyan-3: #144848;
+@cyan-4: #146262;
+@cyan-5: #138585;
+@cyan-6: #13a8a8;
+@cyan-7: #33bcb7;
+@cyan-8: #58d1c9;
+@cyan-9: #84e2d8;
+@cyan-10: #b2f1e8;
 
-@green-1: mix(color(colorPalette('@{green-base}', 8)), @component-background, 15%);
-@green-2: mix(color(colorPalette('@{green-base}', 7)), @component-background, 25%);
-@green-3: mix(@green-base, @component-background, 30%);
-@green-4: mix(@green-base, @component-background, 45%);
-@green-5: mix(@green-base, @component-background, 65%);
-@green-6: mix(@green-base, @component-background, 85%);
-@green-7: mix(color(colorPalette('@{green-base}', 5)), @component-background, 90%);
-@green-8: mix(color(colorPalette('@{green-base}', 4)), @component-background, 95%);
-@green-9: mix(color(colorPalette('@{green-base}', 3)), @component-background, 97%);
-@green-10: mix(color(colorPalette('@{green-base}', 2)), @component-background, 98%);
+// green
+@green-1: #162312;
+@green-2: #1d3712;
+@green-3: #274916;
+@green-4: #306317;
+@green-5: #3c8618;
+@green-6: #49aa19;
+@green-7: #6abe39;
+@green-8: #8fd460;
+@green-9: #b2e58b;
+@green-10: #d5f2bb;
 
-@magenta-1: mix(color(colorPalette('@{magenta-base}', 8)), @component-background, 15%);
-@magenta-2: mix(color(colorPalette('@{magenta-base}', 7)), @component-background, 25%);
-@magenta-3: mix(@magenta-base, @component-background, 30%);
-@magenta-4: mix(@magenta-base, @component-background, 45%);
-@magenta-5: mix(@magenta-base, @component-background, 65%);
-@magenta-6: mix(@magenta-base, @component-background, 85%);
-@magenta-7: mix(color(colorPalette('@{magenta-base}', 5)), @component-background, 90%);
-@magenta-8: mix(color(colorPalette('@{magenta-base}', 4)), @component-background, 95%);
-@magenta-9: mix(color(colorPalette('@{magenta-base}', 3)), @component-background, 97%);
-@magenta-10: mix(color(colorPalette('@{magenta-base}', 2)), @component-background, 98%);
+// magenta
+@magenta-1: #291321;
+@magenta-2: #40162f;
+@magenta-3: #551c3b;
+@magenta-4: #75204f;
+@magenta-5: #a02669;
+@magenta-6: #cb2b83;
+@magenta-7: #e0529c;
+@magenta-8: #f37fb7;
+@magenta-9: #f8a8cc;
+@magenta-10: #fad2e3;
 
-@pink-1: mix(color(colorPalette('@{pink-base}', 8)), @component-background, 15%);
-@pink-2: mix(color(colorPalette('@{pink-base}', 7)), @component-background, 25%);
-@pink-3: mix(@pink-base, @component-background, 30%);
-@pink-4: mix(@pink-base, @component-background, 45%);
-@pink-5: mix(@pink-base, @component-background, 65%);
-@pink-6: mix(@pink-base, @component-background, 85%);
-@pink-7: mix(color(colorPalette('@{pink-base}', 5)), @component-background, 90%);
-@pink-8: mix(color(colorPalette('@{pink-base}', 4)), @component-background, 95%);
-@pink-9: mix(color(colorPalette('@{pink-base}', 3)), @component-background, 97%);
-@pink-10: mix(color(colorPalette('@{pink-base}', 2)), @component-background, 98%);
+// pink
+@pink-1: #291321;
+@pink-2: #40162f;
+@pink-3: #551c3b;
+@pink-4: #75204f;
+@pink-5: #a02669;
+@pink-6: #cb2b83;
+@pink-7: #e0529c;
+@pink-8: #f37fb7;
+@pink-9: #f8a8cc;
+@pink-10: #fad2e3;
 
-@red-1: mix(color(colorPalette('@{red-base}', 8)), @component-background, 15%);
-@red-2: mix(color(colorPalette('@{red-base}', 7)), @component-background, 25%);
-@red-3: mix(@red-base, @component-background, 30%);
-@red-4: mix(@red-base, @component-background, 45%);
-@red-5: mix(@red-base, @component-background, 65%);
-@red-6: mix(@red-base, @component-background, 85%);
-@red-7: mix(color(colorPalette('@{red-base}', 5)), @component-background, 90%);
-@red-8: mix(color(colorPalette('@{red-base}', 4)), @component-background, 95%);
-@red-9: mix(color(colorPalette('@{red-base}', 3)), @component-background, 97%);
-@red-10: mix(color(colorPalette('@{red-base}', 2)), @component-background, 98%);
+// red
+@red-1: #2a1215;
+@red-2: #431418;
+@red-3: #58181c;
+@red-4: #791a1f;
+@red-5: #a61d24;
+@red-6: #d32029;
+@red-7: #e84749;
+@red-8: #f37370;
+@red-9: #f89f9a;
+@red-10: #fac8c3;
 
-@orange-1: mix(color(colorPalette('@{orange-base}', 8)), @component-background, 15%);
-@orange-2: mix(color(colorPalette('@{orange-base}', 7)), @component-background, 25%);
-@orange-3: mix(@orange-base, @component-background, 30%);
-@orange-4: mix(@orange-base, @component-background, 45%);
-@orange-5: mix(@orange-base, @component-background, 65%);
-@orange-6: mix(@orange-base, @component-background, 85%);
-@orange-7: mix(color(colorPalette('@{orange-base}', 5)), @component-background, 90%);
-@orange-8: mix(color(colorPalette('@{orange-base}', 4)), @component-background, 95%);
-@orange-9: mix(color(colorPalette('@{orange-base}', 3)), @component-background, 97%);
-@orange-10: mix(color(colorPalette('@{orange-base}', 2)), @component-background, 98%);
+// orange
+@orange-1: #2b1d11;
+@orange-2: #442a11;
+@orange-3: #593815;
+@orange-4: #7c4a15;
+@orange-5: #aa6215;
+@orange-6: #d87a16;
+@orange-7: #e89a3c;
+@orange-8: #f3b765;
+@orange-9: #f8cf8d;
+@orange-10: #fae3b7;
 
-@yellow-1: mix(color(colorPalette('@{yellow-base}', 8)), @component-background, 15%);
-@yellow-2: mix(color(colorPalette('@{yellow-base}', 7)), @component-background, 25%);
-@yellow-3: mix(@yellow-base, @component-background, 30%);
-@yellow-4: mix(@yellow-base, @component-background, 45%);
-@yellow-5: mix(@yellow-base, @component-background, 65%);
-@yellow-6: mix(@yellow-base, @component-background, 85%);
-@yellow-7: mix(color(colorPalette('@{yellow-base}', 5)), @component-background, 90%);
-@yellow-8: mix(color(colorPalette('@{yellow-base}', 4)), @component-background, 95%);
-@yellow-9: mix(color(colorPalette('@{yellow-base}', 3)), @component-background, 97%);
-@yellow-10: mix(color(colorPalette('@{yellow-base}', 2)), @component-background, 98%);
+// yellow
+@yellow-1: #2b2611;
+@yellow-2: #443b11;
+@yellow-3: #595014;
+@yellow-4: #7c6e14;
+@yellow-5: #aa9514;
+@yellow-6: #d8bd14;
+@yellow-7: #e8d639;
+@yellow-8: #f3ea62;
+@yellow-9: #f8f48b;
+@yellow-10: #fafab5;
 
-@volcano-1: mix(color(colorPalette('@{volcano-base}', 8)), @component-background, 15%);
-@volcano-2: mix(color(colorPalette('@{volcano-base}', 7)), @component-background, 25%);
-@volcano-3: mix(@volcano-base, @component-background, 30%);
-@volcano-4: mix(@volcano-base, @component-background, 45%);
-@volcano-5: mix(@volcano-base, @component-background, 65%);
-@volcano-6: mix(@volcano-base, @component-background, 85%);
-@volcano-7: mix(color(colorPalette('@{volcano-base}', 5)), @component-background, 90%);
-@volcano-8: mix(color(colorPalette('@{volcano-base}', 4)), @component-background, 95%);
-@volcano-9: mix(color(colorPalette('@{volcano-base}', 3)), @component-background, 97%);
-@volcano-10: mix(color(colorPalette('@{volcano-base}', 2)), @component-background, 98%);
+// volcano
+@volcano-1: #2b1611;
+@volcano-2: #441d12;
+@volcano-3: #592716;
+@volcano-4: #7c3118;
+@volcano-5: #aa3e19;
+@volcano-6: #d84a1b;
+@volcano-7: #e87040;
+@volcano-8: #f3956a;
+@volcano-9: #f8b692;
+@volcano-10: #fad4bc;
 
-@geekblue-1: mix(color(colorPalette('@{geekblue-base}', 8)), @component-background, 15%);
-@geekblue-2: mix(color(colorPalette('@{geekblue-base}', 7)), @component-background, 25%);
-@geekblue-3: mix(@geekblue-base, @component-background, 30%);
-@geekblue-4: mix(@geekblue-base, @component-background, 45%);
-@geekblue-5: mix(@geekblue-base, @component-background, 65%);
-@geekblue-6: mix(@geekblue-base, @component-background, 85%);
-@geekblue-7: mix(color(colorPalette('@{geekblue-base}', 5)), @component-background, 90%);
-@geekblue-8: mix(color(colorPalette('@{geekblue-base}', 4)), @component-background, 95%);
-@geekblue-9: mix(color(colorPalette('@{geekblue-base}', 3)), @component-background, 97%);
-@geekblue-10: mix(color(colorPalette('@{geekblue-base}', 2)), @component-background, 98%);
+// geekblue
+@geekblue-1: #131629;
+@geekblue-2: #161d40;
+@geekblue-3: #1c2755;
+@geekblue-4: #203175;
+@geekblue-5: #263ea0;
+@geekblue-6: #2b4acb;
+@geekblue-7: #5273e0;
+@geekblue-8: #7f9ef3;
+@geekblue-9: #a8c1f8;
+@geekblue-10: #d2e0fa;
 
-@lime-1: mix(color(colorPalette('@{lime-base}', 8)), @component-background, 15%);
-@lime-2: mix(color(colorPalette('@{lime-base}', 7)), @component-background, 25%);
-@lime-3: mix(@lime-base, @component-background, 30%);
-@lime-4: mix(@lime-base, @component-background, 45%);
-@lime-5: mix(@lime-base, @component-background, 65%);
-@lime-6: mix(@lime-base, @component-background, 85%);
-@lime-7: mix(color(colorPalette('@{lime-base}', 5)), @component-background, 90%);
-@lime-8: mix(color(colorPalette('@{lime-base}', 4)), @component-background, 95%);
-@lime-9: mix(color(colorPalette('@{lime-base}', 3)), @component-background, 97%);
-@lime-10: mix(color(colorPalette('@{lime-base}', 2)), @component-background, 98%);
+// lime
+@lime-1: #1f2611;
+@lime-2: #2e3c10;
+@lime-3: #3e4f13;
+@lime-4: #536d13;
+@lime-5: #6f9412;
+@lime-6: #8bbb11;
+@lime-7: #a9d134;
+@lime-8: #c9e75d;
+@lime-9: #e4f88b;
+@lime-10: #f0fab5;
 
-@gold-1: mix(color(colorPalette('@{gold-base}', 8)), @component-background, 15%);
-@gold-2: mix(color(colorPalette('@{gold-base}', 7)), @component-background, 25%);
-@gold-3: mix(@gold-base, @component-background, 30%);
-@gold-4: mix(@gold-base, @component-background, 45%);
-@gold-5: mix(@gold-base, @component-background, 65%);
-@gold-6: mix(@gold-base, @component-background, 85%);
-@gold-7: mix(color(colorPalette('@{gold-base}', 5)), @component-background, 90%);
-@gold-8: mix(color(colorPalette('@{gold-base}', 4)), @component-background, 95%);
-@gold-9: mix(color(colorPalette('@{gold-base}', 3)), @component-background, 97%);
-@gold-10: mix(color(colorPalette('@{gold-base}', 2)), @component-background, 98%);
+// gold
+@gold-1: #2b2111;
+@gold-2: #443111;
+@gold-3: #594214;
+@gold-4: #7c5914;
+@gold-5: #aa7714;
+@gold-6: #d89614;
+@gold-7: #e8b339;
+@gold-8: #f3cc62;
+@gold-9: #f8df8b;
+@gold-10: #faedb5;
 
 // Color used by default to control hover and active backgrounds and for
 // alert info backgrounds.
-@primary-1: mix(color(colorPalette('@{primary-color}', 8)), @component-background, 15%);
-@primary-2: mix(color(colorPalette('@{primary-color}', 7)), @component-background, 25%);
-@primary-3: mix(@primary-color, @component-background, 30%);
-@primary-4: mix(@primary-color, @component-background, 45%);
-@primary-5: mix(@primary-color, @component-background, 65%);
-@primary-6: @primary-color;
-@primary-7: mix(color(colorPalette('@{primary-color}', 5)), @component-background, 90%);
-@primary-8: mix(color(colorPalette('@{primary-color}', 4)), @component-background, 95%);
-@primary-9: mix(color(colorPalette('@{primary-color}', 3)), @component-background, 97%);
-@primary-10: mix(color(colorPalette('@{primary-color}', 2)), @component-background, 98%);
+@primary-1: @blue-1;
+@primary-2: @blue-2;
+@primary-3: @blue-3;
+@primary-4: @blue-4;
+@primary-5: @blue-5;
+@primary-6: @blue-6;
+@primary-7: @blue-7;
+@primary-8: @blue-8;
+@primary-9: @blue-9;
+@primary-10: @blue-10;
+
+@primary-color: @blue-6;
+@primary-color-hover: @blue-7;
+@primary-color-active: @blue-5;
+@success-color: @green-6;
+@warning-color: @gold-6;
+@error-color: #dc4446;
+@info-color: @primary-color;
+@processing-color: @primary-color;
 
 // Layer background
 @popover-background: #1f1f1f;
-@popover-customize-border-color: #3a3a3a;
+@popover-customize-border-color: #424242;
 @body-background: @black;
 @component-background: #141414;
 
-@text-color: fade(@white, 85%);
-@text-color-secondary: fade(@white, 45%);
+@text-color: rgba(255, 255, 255, 0.85);
+@text-color-secondary: rgba(255, 255, 255, 0.65);
 @text-color-inverse: @white;
-@icon-color-hover: fade(@white, 75%);
-@heading-color: fade(@white, 85%);
+@icon-color: rgba(255, 255, 255, 0.45);
+@icon-color-hover: rgba(255, 255, 255, 0.85);
+@heading-color: @text-color;
 
 // The background colors for active and hover states for things like
 // list items or table cells.
 @item-active-bg: @primary-1;
-@item-hover-bg: fade(@white, 8%);
-@fill-color: rgba(255, 255, 255, 0.15);
+@item-hover-bg: rgba(255, 255, 255, 0.08);
+@fill-color: rgba(255, 255, 255, 0.18);
 
 // Border color
-@border-color-base: #434343; // base border outline a component
+@border-color-base: #424242; // base border outline a component
 @border-color-split: #303030; // split border inside a component
 
-@background-color-light: fade(@white, 4%); // background of header and selected item
-@background-color-base: fade(@white, 8%); // Default grey background color
+@background-color-light: rgba(255, 255, 255, 0.04); // background of header and selected item
+@background-color-base: rgba(255, 255, 255, 0.08); // Default grey background color
 
 // Disabled states
-@disabled-color: fade(@white, 30%);
+@disabled-color: rgba(255, 255, 255, 0.25);
 @disabled-bg: @background-color-base;
 @disabled-color-dark: fade(@white, 30%);
 
@@ -261,7 +284,7 @@
 // Input
 // ---
 @input-bg: transparent;
-@input-placeholder-color: fade(@white, 30%);
+@input-placeholder-color: rgba(255, 255, 255, 0.25);
 @input-icon-color: fade(@white, 30%);
 @input-number-handler-active-bg: @item-hover-bg;
 @input-icon-hover-color: fade(@white, 85%);
@@ -289,7 +312,7 @@
 // Tooltip
 // ---
 // Tooltip background color
-@tooltip-bg: #434343;
+@tooltip-bg: #424242;
 
 // Menu
 // ---
@@ -322,7 +345,7 @@
 @table-row-hover-bg: #262626;
 @table-header-cell-split-color: fade(@white, 8%);
 @table-header-sort-bg: #262626;
-@table-header-filter-active-bg: #434343;
+@table-header-filter-active-bg: #424242;
 @table-header-sort-active-bg: #303030;
 @table-fixed-header-sort-active-bg: #222;
 @table-filter-btns-bg: @popover-background;
@@ -460,8 +483,8 @@
 
 // Segmented
 // ---
-@segmented-bg: fade(@black, 25%);
-@segmented-hover-bg: fade(@black, 45%);
-@segmented-selected-bg: #333333;
-@segmented-label-color: fade(@white, 65%);
-@segmented-label-hover-color: fade(@white, 85%);
+@segmented-bg: @body-background;
+@segmented-hover-bg: rgba(255, 255, 255, 0.12);
+@segmented-selected-bg: @popover-background;
+@segmented-label-color: rgba(255, 255, 255, 0.65);
+@segmented-label-hover-color: rgba(255, 255, 255, 0.85);
