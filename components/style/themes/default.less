@@ -17,7 +17,7 @@
 @primary-color: @blue-6;
 @primary-color-hover: color(colorPalette('@{primary-color}', 5));
 @primary-color-active: color(colorPalette('@{primary-color}', 7));
-@primary-color-outline: fade(@primary-color, @outline-fade);
+@primary-color-outline: rgba(5, 145, 255, 0.1);
 
 @processing-color: @blue-6;
 
@@ -84,12 +84,12 @@
   'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
   'Noto Color Emoji';
 @code-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
-@text-color: fade(@black, 85%);
-@text-color-secondary: fade(@black, 45%);
+@text-color: rgba(0, 0, 0, 0.88);
+@text-color-secondary: rgba(0, 0, 0, 0.65);
 @text-color-inverse: @white;
-@icon-color: inherit;
-@icon-color-hover: fade(@black, 75%);
-@heading-color: fade(@black, 85%);
+@icon-color: rgba(0, 0, 0, 0.45);
+@icon-color-hover: rgba(0, 0, 0, 0.88);
+@heading-color: @text-color;
 @text-color-dark: fade(@white, 85%);
 @text-color-secondary-dark: fade(@white, 65%);
 @text-selection-bg: @primary-color;
@@ -105,19 +105,19 @@
 @heading-4-size: ceil(@font-size-base * 1.42);
 @heading-5-size: ceil(@font-size-base * 1.14);
 // https://github.com/ant-design/ant-design/issues/20210
-@line-height-base: 1.5715;
+@line-height-base: 1.57142857;
 @line-height-lg: 1.5;
 @line-width: 1px;
-@line-width-focus: calc(@line-width * 3);
-@border-radius-base: 2px;
-@border-radius-sm: 2px;
-@border-radius-lg: 4px;
+@line-width-focus: 3px;
+@border-radius-base: 6px;
+@border-radius-sm: 4px;
+@border-radius-lg: 8px;
 
 // control border
 @control-border-radius: @border-radius-base;
 
 // arrow border
-@arrow-border-radius: 2px;
+@arrow-border-radius: @border-radius-sm;
 
 // vertical paddings
 @padding-lg: 24px; // containers
@@ -145,7 +145,7 @@
 // The background colors for active and hover states for things like
 // list items or table cells.
 @item-active-bg: @primary-1;
-@item-hover-bg: #f5f5f5;
+@item-hover-bg: rgba(0, 0, 0, 0.04);
 @fill-color: rgba(0, 0, 0, 0.15);
 
 // ICONFONT
@@ -153,8 +153,8 @@
 
 // LINK
 @link-color: @primary-color;
-@link-hover-color: color(colorPalette('@{link-color}', 5));
-@link-active-color: color(colorPalette('@{link-color}', 7));
+@link-hover-color: @primary-4;
+@link-active-color: @primary-7;
 @link-decoration: none;
 @link-hover-decoration: none;
 @link-focus-decoration: none;
@@ -177,8 +177,8 @@
 @ease-in-out-quint: cubic-bezier(0.86, 0, 0.07, 1);
 
 // Border color
-@border-color-base: hsv(0, 0, 85%); // base border outline a component
-@border-color-split: hsv(0, 0, 94%); // split border inside a component
+@border-color-base: #d9d9d9; // base border outline a component
+@border-color-split: rgba(5, 5, 5, 0.06); // split border inside a component
 @border-color-inverse: @white;
 @border-color-primary: @primary-3;
 @border-width-base: 1px; // width of the border for a component
@@ -188,16 +188,16 @@
 @outline-blur-size: 0;
 @outline-width: 2px;
 @outline-color: @primary-color; // No use anymore
-@outline-fade: 20%;
+@outline-fade: 10%;
 
-@background-color-light: hsv(0, 0, 98%); // background of header and selected item
-@background-color-base: hsv(0, 0, 96%); // Default grey background color
-@background-color-dark: hsv(0, 0, 94%); // dark grey background color
+@background-color-light: rgba(0, 0, 0, 0.02); // background of header and selected item
+@background-color-base: rgba(0, 0, 0, 0.04); // Default grey background color
+@background-color-dark: rgba(0, 0, 0, 0.06); // dark grey background color
 
 // Disabled states
 @disabled-color: fade(#000, 25%);
 @disabled-bg: @background-color-base;
-@disabled-active-bg: tint(@black, 90%);
+@disabled-active-bg: rgba(0, 0, 0, 0.15);
 @disabled-color-dark: fade(#fff, 35%);
 
 // Shadow
@@ -218,12 +218,12 @@
 // Buttons
 @btn-font-weight: 400;
 @btn-border-radius-base: @border-radius-base;
-@btn-border-radius-sm: @border-radius-base;
+@btn-border-radius-sm: @border-radius-sm;
 @btn-border-width: @border-width-base;
 @btn-border-style: @border-style-base;
-@btn-shadow: 0 2px 0 rgba(0, 0, 0, 0.015);
-@btn-primary-shadow: 0 2px 0 rgba(0, 0, 0, 0.045);
-@btn-text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.12);
+@btn-shadow: 0 2px 0 rgba(0, 0, 0, 0.02);
+@btn-primary-shadow: 0 2px 0 rgba(5, 145, 255, 0.1);
+@btn-text-shadow: none;
 
 @btn-primary-color: #fff;
 @btn-primary-bg: @primary-color;
@@ -270,7 +270,7 @@
 @btn-group-border: @primary-5;
 
 @btn-link-hover-bg: transparent;
-@btn-text-hover-bg: rgba(0, 0, 0, 0.018);
+@btn-text-hover-bg: rgba(0, 0, 0, 0.04);
 
 // Checkbox
 @checkbox-size: 16px;
@@ -457,7 +457,7 @@
 @input-padding-vertical-lg: (
     ceil(((@input-height-lg - @font-size-lg * @line-height-base) / 2) * 10) / 10
   ) - @border-width-base;
-@input-placeholder-color: hsv(0, 0, 75%);
+@input-placeholder-color: rgba(0, 0, 0, 0.25);
 @input-color: @text-color;
 @input-icon-color: @input-color;
 @input-border-color: @border-color-base;
@@ -538,7 +538,7 @@
 // Tooltip text color
 @tooltip-color: #fff;
 // Tooltip background color
-@tooltip-bg: rgba(0, 0, 0, 0.75);
+@tooltip-bg: rgba(0, 0, 0, 0.85);
 // Tooltip arrow width
 @tooltip-arrow-width: 16px;
 // Tooltip distance with trigger
@@ -593,7 +593,7 @@
 @modal-mask-bg: fade(@black, 45%);
 @modal-confirm-body-padding: 32px 32px 24px;
 @modal-confirm-title-font-size: @font-size-lg;
-@modal-border-radius: @border-radius-base;
+@modal-border-radius: @border-radius-lg;
 
 // Progress
 // --
@@ -681,7 +681,7 @@
 @table-padding-vertical-sm: (@table-padding-vertical / 2);
 @table-padding-horizontal-sm: (@table-padding-horizontal / 2);
 @table-border-color: @border-color-split;
-@table-border-radius-base: @border-radius-base;
+@table-border-radius-base: @border-radius-lg;
 @table-footer-bg: @background-color-light;
 @table-footer-color: @heading-color;
 @table-header-bg-sm: @table-header-bg;
@@ -706,7 +706,7 @@
 
 // Tag
 // --
-@tag-border-radius: @border-radius-base;
+@tag-border-radius: @border-radius-sm;
 @tag-default-bg: @background-color-light;
 @tag-default-color: @text-color;
 @tag-font-size: @font-size-sm;
@@ -784,7 +784,7 @@
 @card-background: @component-background;
 @card-shadow: 0 1px 2px -2px rgba(0, 0, 0, 0.16), 0 3px 6px 0 rgba(0, 0, 0, 0.12),
   0 5px 12px 4px rgba(0, 0, 0, 0.09);
-@card-radius: @border-radius-base;
+@card-radius: @border-radius-lg;
 @card-head-tabs-margin-bottom: -17px;
 @card-head-extra-color: @text-color;
 
@@ -1101,8 +1101,8 @@
 
 // Segmented
 // ---
-@segmented-bg: fade(@black, 4%);
-@segmented-hover-bg: fade(@black, 6%);
+@segmented-bg: #f5f5f5;
+@segmented-hover-bg: rgba(0, 0, 0, 0.06);
 @segmented-selected-bg: @white;
 @segmented-label-color: fade(@black, 65%);
 @segmented-label-hover-color: #262626;
